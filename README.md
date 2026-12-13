@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Jitendra
 - 👀 I’m interested in learing new stuff everyday.
-- 🌱 I’m currently working on becoming a Full stack Java Devloper.
+- 🌱 I’m currently working as a Full stack Java Devloper.
 - 📫 How to reach me -> Jitendra.kondru07@gmail.com
 
 <!---
